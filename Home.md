@@ -1,5 +1,5 @@
-# Welcome to the Balatro University Challenge Bundle [^1] Wiki
-[^1]: Henceforth known as BU-CB
+# Welcome to the Balatro University Challenge Bundle[^1] Wiki
+[^1]: This is the first footnote.
 
 This wiki is dedicated to helping you create custom challenges for BU-CB. Whether you are a beginner or an experienced modder, you will find detailed instructions, best practices, and resources here.
 
