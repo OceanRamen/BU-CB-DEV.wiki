@@ -54,7 +54,6 @@ This is perhaps the most important part of creating a challenge- implementing wh
 
     rules = {
         custom = {
-          { id = "cm_credit", value = Challenge.DESIGNER },
           { id = "cm_force_hand", value = "Straight" },
         },
         modifiers = {},
