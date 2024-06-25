@@ -2,7 +2,7 @@
 ## 0. Creating your Challenge File
 Creating a new basic challenge with the BU-CB system is quite quick and easy. 
 For this guide I will be referencing the existing challenge "Load Bearing".
-To start, simply create a file with the name of the challenge and the .lua extension, such as "load_bearing.lua". For now, it does not matter where the file is located.
+To start, simply create a file with the name of the challenge and the .lua extension, such as `load_bearing.lua`. For now, it does not matter where the file is located.
 
 To begin creating your challenge, you will need to open the file in whatever code editor you normally use. If you do not have any installed, you may install [VIM](https://www.vim.org/download.php) here, or perhaps easier for unfamiliar users, [Visual Studio Code](https://code.visualstudio.com/download) here.
 
@@ -18,7 +18,6 @@ Once your file has been opened within your favorite editor, you may paste in the
       id = "cm_mod_" .. Challenge.NAME:gsub("%s+", "_") .. "_1",
       rules = {
         custom = {
-          { id = "cm_credit", value = Challenge.DESIGNER },
         },
         modifiers = {},
       },
