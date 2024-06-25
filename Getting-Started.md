@@ -43,7 +43,7 @@ At the top of your Challenge file, you will see the following fields:
     Challenge.DESIGNER = "USERNAME"
     Challenge.DATE_CREATED = 240625 --Y/M/D
     Challenge.VERSION = "1.0.0"
-Each one of these is a primary identifier for what the challenge is. The first thing you should do when creating a challenge is to input it's name (even if its a work in progress), input whatever username you'd like to use to identify you as its designer, and give DATE_CREATED a value corresponding to the date it was created. In this example, the provided date was the 25th of June, 2024 (24(Y)/06(M)/25(D)).
+Each one of these is a primary identifier for what the challenge is. The first thing you should do when creating a challenge is to input it's name (even if its a work in progress), input whatever username you'd like to use to identify you as its designer, and give DATE_CREATED a value corresponding to the date it was created. In this example, the provided date was the 25th of June, 2024 (24(Y)/06(M)/25(D)). The Version is unimportant for this case and may be left as is.
 ## 2. Challenge Rules
 This is perhaps the most important part of creating a challenge- implementing whatever custom challenge rules you would like. The base game has a few modifiers you can use, and BU-CB provides you with many more to choose from as well.
  
@@ -109,7 +109,8 @@ Another of the most important aspects of a challenge is your starting position- 
     vouchers = {
     { id = 'v_omen_globe' },
     },
-I can't list every id for these values in this guide, as it would be too long, though you can find them elsewhere in the wiki.
+Edition modifiers are either 'negative', 'holo', 'polychrome', or 'foil', as expected. In order to set a joker to rental or perishable, it is the same as eternal- just a simple "perishable = true" works within the BU-CB mod, though it wont work in vanilla.
+I can't list every id for these values in this guide, as it would be too far too long, though you can find them elsewhere in the wiki.
 
 We aren't limited to adding just one of these items, you can add as many different (and the same) items in these fields as you want, though stacking too many of a voucher or a joker may have unintended consequences. Now that you've added custom rules, modifiers, jokers, consumables and vouchers to your challenge, we are on to the last 2 steps: Deck and Restrictions.
 ## 5. Customizing your Deck
@@ -163,7 +164,7 @@ As before, we will ban through the use of a `{ id = '' },`statement. Banning jok
 	    { id = "p_arcana_mega_1"},
 	    { id = "p_arcana_mega_2"},
     },
-There is a way to package these so that the restrictions tab in game only shows 1 pack but bans everything, though I'm going to ignore that for the sake of simplicity in this guide. You may ban cards in any order you want, so dont worry about switching between banning jokers, packs, tarots etc.
+There is a way to package these so that the restrictions tab in game only shows 1 pack but bans everything, though I'm going to ignore that for the sake of simplicity in this guide. You may ban cards in any order you want, so dont worry about switching between banning jokers, packs, tarots etc if a challenge is just for personal use. However, if you'd like your challenge to be added to the mod, it is helpful for them to be ordered in groups for both dev and player understanding.
 
 Moving on to the `banned_tags` section of the restrictions, we can do the same here. For the sake of brevity I'm going to avoid listing out more examples of the same thing- the id's for the skip tags can be found listed elsewhere in the wiki, though they generally match the tags in-game name.
 
