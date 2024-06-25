@@ -47,7 +47,7 @@ At the top of your Challenge file, you will see the following fields:
     Challenge.VERSION = "1.0.0"
 Each one of these is a primary identifier for what the challenge is. The first thing you should do when creating a challenge is to input it's name (even if its a work in progress), input whatever username you'd like to use to identify you as its designer, and give DATE_CREATED a value corresponding to the date it was created. In this example, the provided date was the 25th of June, 2024 (24(Y)/06(M)/25(D)).
 ## 2. Challenge Rules
-This is perhaps the most important part of creating a challenge- implementing whatever custom challenge rules you would like. The base game has a few modifiers you can use, and BU-CB provides you with many more to choose from as well. You will always have the `{id = cm_credit, value = Challenge.DESIGNER}` rule within your challenge, unless you don't want to be accredited for its creation.
+This is perhaps the most important part of creating a challenge- implementing whatever custom challenge rules you would like. The base game has a few modifiers you can use, and BU-CB provides you with many more to choose from as well.
  
  To begin with, we will address the `custom = {` portion of the rules. In order to implement a new rule, you must define a new `id`, and in some cases, hand it a `value`. In our Load Bearing challenge, I'm going to implement a rule called `cm_force_hand` and give it a value of `Straight`, which looks like this:
  
